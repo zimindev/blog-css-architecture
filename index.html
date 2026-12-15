@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Architecture: How to Organise Styles in a Project | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/css-architecture-how-to-organise-styles/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cards">
+    <article class="card">
+      <h3 class="card__title">Normal</h3>
+      <p class="card__text">The base block.</p>
+    </article>
+    <article class="card card--featured">
+      <h3 class="card__title">Featured</h3>
+      <p class="card__text">The modifier changes one variable.</p>
+    </article>
+    <article class="card u-center">
+      <h3 class="card__title">Centred</h3>
+      <p class="card__text">One utility class.</p>
+    </article>
+  </div>
+</body>
+</html>

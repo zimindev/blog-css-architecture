@@ -1,0 +1,3 @@
+.l-sidebar { width: 300px; }    /* layout */
+.menu { }                       /* module */
+.is-open { display: block; }    /* state */

@@ -1,0 +1,13 @@
+css/
+├── style.css          entry point
+├── base/
+│   ├── reset.css
+│   ├── variables.css
+│   └── typography.css
+├── layout/
+│   ├── header.css
+│   └── footer.css
+├── components/
+│   ├── button.css
+│   └── card.css
+└── utilities.css

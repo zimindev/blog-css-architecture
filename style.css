@@ -1,0 +1,27 @@
+@layer layout, components, utilities;
+
+@layer layout {
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+  }
+}
+
+@layer components {
+  .card {
+    --card-accent: #8b949e;
+    padding: 20px;
+    border: 2px solid var(--card-accent);
+    border-radius: 14px;
+  }
+
+  .card__title { margin: 0 0 8px; color: var(--card-accent); }
+  .card__text  { margin: 0; }
+
+  .card--featured { --card-accent: #ffa657; }
+}
+
+@layer utilities {
+  .u-center { text-align: center; }
+}
